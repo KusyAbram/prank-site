@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <title>Вжух!</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #2d2d44;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        text-align: center;
+      }
+      .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 20px;
+        max-width: 1200px;
+        width: 90%;
+      }
+      .side-img {
+        max-width: 220px;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+      }
+      .center-block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+      h1 {
+        font-size: 40px;
+        margin: 0;
+      }
+      p {
+        font-size: 20px;
+        color: #cccccc;
+        margin: 0;
+      }
+      .dancing-rat {
+        border: none;
+        outline: none;
+        box-shadow: none;
+        border-radius: 0;
+        max-width: 350px;
+        height: auto;
+      }
+      .main-img {
+        max-width: 350px;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 0 30px rgba(255, 165, 0, 0.3);
+      }
+      a.back {
+        margin-top: 30px;
+        color: #ffd166;
+        text-decoration: none;
+        font-size: 18px;
+      }
+      a.back:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Левая картинка -->
+      <img src="rat-dancing-meme.gif" alt="Танцующая крыса" class="dancing-rat">
+
+      <!-- Центральный блок: текст + главная картинка -->
+      <div class="center-block">
+        <img src="rat.png" alt="Вжух и ты крыса" class="main-img">
+        <p>(это розыгрыш ( >⩌< ))</p>
+      </div>
+
+      <!-- Правая картинка -->
+      <img src="rat-dancing-meme.gif" alt="Танцующая крыса" class="dancing-rat">
+    </div>
+
+    <a href="index.html" class="back">← Вернуться назад</a>
+  </body>
+</html>
